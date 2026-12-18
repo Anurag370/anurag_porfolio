@@ -17,7 +17,7 @@ export const openSource: OpenSourceConfig = {
   intro:
     "I learn best by reading how other people build. My open-source journey focuses on contributing to projects I actually use — fixing bugs, improving docs and shipping small, reviewable pull requests.",
   // TODO(anurag): your GitHub username (no @, e.g. "anurag123").
-  githubUsername: "",
+  githubUsername: "anurag370",
   showLiveStats: true,
   highlights: [
     // TODO(anurag): replace with real repositories you have contributed to

@@ -30,6 +30,57 @@ export const projectCategories: { id: ProjectCategory | "all"; label: string }[]
 ];
 
 export const projects: Project[] = [
+
+
+{
+  slug: "enterprise-rag",
+  title: "Enterprise-RAG",
+  tagline: "An intelligent AI-powered knowledge retrieval platform.",
+  description:
+    "An enterprise-focused Retrieval-Augmented Generation (RAG) system that enables users to interact with organizational documents and retrieve context-aware answers using large language models.",
+  status: "shipped",
+  enabled: true,
+  featured: true,
+  categories: ["full-stack", "ai-ml"],
+  problem:
+    "Organizations often store large amounts of information across multiple documents, making it difficult to find relevant information quickly and obtain accurate answers.",
+  solution:
+    "Enterprise-RAG combines document retrieval, semantic search, and large language models to provide relevant, context-aware responses grounded in enterprise knowledge sources.",
+  contribution:
+    "Designed and developed an AI-powered RAG pipeline for document ingestion, semantic indexing, contextual retrieval, and intelligent question answering.",
+  features: [
+    "Document ingestion and processing",
+    "Semantic search and vector-based retrieval",
+    "Context-aware AI question answering",
+    "LLM-powered response generation",
+    "Enterprise knowledge management",
+  ],
+  challenges: [
+    "Building an effective document processing and retrieval pipeline.",
+    "Improving retrieval relevance and response accuracy.",
+    "Managing context efficiently when working with large documents.",
+    "Integrating vector search with large language models.",
+  ],
+  tech: [
+    "Python",
+    "LangChain",
+    "LLMs",
+    "Vector Database",
+    "RAG",
+    "Embeddings",
+  ],
+  links: {
+    github: "https://github.com/Anurag370/Enterprise-RAG",
+    demo: "",
+    docs: "",
+  },
+  image: null,
+  accent: 235,
+  metrics: [],
+  caseStudy: [],
+  period: "2025",
+},
+
   {
     slug: "learnos",
     title: "LearnOS",
@@ -73,7 +124,7 @@ export const projects: Project[] = [
     tagline: "Plant disease detection with PyTorch and CNNs.",
     description:
       "A computer-vision project that classifies leaf images to flag common plant diseases, built as a hands-on deep learning pipeline.",
-    status: "in-progress",
+    status: "shipped",
     enabled: true,
     featured: true,
     categories: ["ai-ml"],
@@ -82,7 +133,7 @@ export const projects: Project[] = [
     solution:
       "A convolutional neural network trained on leaf imagery classifies images into disease categories, making detection instant from a photo.",
     contribution:
-      "TODO — describe your role: data preparation, model architecture, training/evaluation, inference API or UI.",
+      "Developed PlantHealthAI, an AI-powered solution designed to identify plant diseases and support smarter plant health management.",
     features: [
       "CNN-based image classification",
       "Dataset preprocessing and augmentation",
@@ -90,12 +141,12 @@ export const projects: Project[] = [
       "Inference from a single leaf photo",
     ],
     challenges: [
-      "TODO — describe real challenges (class imbalance, overfitting, dataset size, inference speed…).",
+      "",
     ],
     tech: ["Python", "PyTorch", "CNNs", "OpenCV", "NumPy"],
     links: {
-      github: "", // TODO(anurag): repo URL
-      demo: "",
+      github: "https://github.com/Anurag370/PlantHealthAI-ML-OPs", // TODO(anurag): repo URL
+      demo: "https://planthealthai-ml-ops-anuraghomroy.streamlit.app/",
       docs: "",
     },
     image: null,
@@ -119,7 +170,7 @@ export const projects: Project[] = [
     solution:
       "VitalAI explores a single conversational surface that understands context and surfaces relevant recommendations and reminders.",
     contribution:
-      "TODO — describe what you built: conversation flows, retrieval layer, UI, integrations…",
+      "",
     features: [
       "Conversational AI interface",
       "Context-aware recommendations",
@@ -127,7 +178,7 @@ export const projects: Project[] = [
       "Modular, extensible architecture",
     ],
     challenges: [
-      "TODO — describe real challenges (grounding model outputs, privacy considerations, latency…).",
+      "",
     ],
     tech: ["React", "FastAPI", "LLM APIs", "Vector database", "PostgreSQL"],
     links: {
@@ -156,7 +207,7 @@ export const projects: Project[] = [
     solution:
       "Faces are detected and matched against an enrolled roster, writing timestamped attendance records automatically.",
     contribution:
-      "TODO — describe your role: detection pipeline, enrollment flow, matching logic, records UI…",
+      "Developed a Smart Face Recognition Attendance System that automates attendance tracking using facial recognition technology for accurate and efficient record management.",
     features: [
       "Face detection and enrolment",
       "Roster matching with confidence handling",
@@ -164,11 +215,11 @@ export const projects: Project[] = [
       "Admin view for sessions",
     ],
     challenges: [
-      "TODO — describe real challenges (lighting variation, false matches, latency…).",
+      "",
     ],
     tech: ["Python", "OpenCV", "Facial recognition", "FastAPI", "SQLite"],
     links: {
-      github: "", // TODO(anurag): repo URL
+      github: "https://github.com/Anurag370/Smart-Attendance-System-Face-Recognition", // TODO(anurag): repo URL
       demo: "",
       docs: "",
     },
